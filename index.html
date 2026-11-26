@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Body Scent | น้ำหอมฉีดตัวและโรลออน 4 อารมณ์</title>
+  <meta name="description" content="Body Scent น้ำหอมฉีดตัวและโรลออน 4 อารมณ์ Fresh, Sweet, Confident, Romance ออกแบบมาเพื่อทุกจังหวะของวัน">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Hero เต็มจอแรก */
+    .hero--full {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: calc(100vh - 77px);
+      min-height: calc(100svh - 77px);
+      padding: var(--s-6) 0;
+      text-align: center;
+    }
+    .hero--full h1 {
+      max-width: 17em;
+      margin: 0 auto var(--s-4);
+      font-family: var(--f-serif);
+      font-size: clamp(1.9rem, 4.4vw, 3.3rem);
+      font-weight: 300;
+      line-height: 1.6;
+    }
+    .hero__rule {
+      display: block;
+      width: 1px;
+      height: 56px;
+      margin: 0 auto var(--s-4);
+      background: var(--c-accent);
+    }
+
+    /* การ์ด mood แบบลิงก์ */
+    a.mood-card { display: block; color: inherit; }
+    .mood-card .mood-th {
+      display: block;
+      margin-bottom: var(--s-2);
+      font-size: 0.88rem;
+      color: var(--c-ink-soft);
+    }
+    .mood-card .mood-more {
+      display: inline-block;
+      margin-top: var(--s-2);
+      font-size: 0.88rem;
+      color: var(--c-ink);
+      border-bottom: 1px solid var(--mood);
+      padding-bottom: 2px;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="index.html">Body Scent</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">เมนู</button>
+      <nav class="nav" id="site-nav" aria-label="เมนูหลัก">
+        <a href="index.html" aria-current="page">หน้าแรก</a>
+        <a href="product.html">สินค้าทั้งหมด</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero hero--full">
+      <div class="container">
+        <span class="hero__rule" aria-hidden="true"></span>
+        <h1>ปลุกทุกอารมณ์ให้ชัดเจนในแบบที่เป็นคุณ ด้วยกลิ่นหอมที่ออกแบบมาเพื่อทุกจังหวะของวัน</h1>
+        <a class="btn" href="product.html">ดูสินค้าทั้งหมด</a>
+      </div>
+    </section>
+
+    <section class="section" id="moods">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">เลือกกลิ่นตามอารมณ์</h2>
+          <p class="lead">4 อารมณ์ ให้คุณเลือกกลิ่นที่ใช่สำหรับวันนี้</p>
+        </div>
+
+        <div class="grid grid--4">
+          <a class="mood-card" href="product.html?mood=fresh" data-mood="fresh">
+            <span class="mood-dot"></span>
+            <h3>Fresh</h3>
+            <span class="mood-th">สดชื่น</span>
+            <p>กลิ่นหอมโปร่งสะอาดที่ช่วยปลุกความตื่นตัวให้พร้อมเริ่มต้นวันใหม่อย่างเบาสบาย เหมือนได้สูดอากาศบริสุทธิ์หลังฝนตกในทุกครั้งที่ฉีด</p>
+            <span class="mood-more">ดูกลิ่น Fresh</span>
+          </a>
+
+          <a class="mood-card" href="product.html?mood=sweet" data-mood="sweet">
+            <span class="mood-dot"></span>
+            <h3>Sweet</h3>
+            <span class="mood-th">หวานละมุน</span>
+            <p>ความหวานแผ่วเบาที่โอบกอดคุณด้วยความอ่อนโยนและอบอุ่นใจ เติมเสน่ห์น่ารักสดใสให้เข้าถึงง่ายโดยไม่เลี่ยนจนเกินไป</p>
+            <span class="mood-more">ดูกลิ่น Sweet</span>
+          </a>
+
+          <a class="mood-card" href="product.html?mood=confident" data-mood="confident">
+            <span class="mood-dot"></span>
+            <h3>Confident</h3>
+            <span class="mood-th">มั่นใจ</span>
+            <p>กลิ่นหอมนิ่งเรียบแต่แฝงไปด้วยความดูดีและน่าเชื่อถือ เสริมบุคลิกให้คุณพร้อมก้าวออกไปเจอผู้คนและรับมือกับทุกสถานการณ์สำคัญ</p>
+            <span class="mood-more">ดูกลิ่น Confident</span>
+          </a>
+
+          <a class="mood-card" href="product.html?mood=romance" data-mood="romance">
+            <span class="mood-dot"></span>
+            <h3>Romance</h3>
+            <span class="mood-th">โรแมนติก</span>
+            <p>เสน่ห์ความหวานที่ลุ่มลึกและอบอุ่นชวนหลงใหล ทิ้งร่องรอยความน่าจดจำไว้รอบตัวในทุกช่วงเวลาพิเศษ</p>
+            <span class="mood-more">ดูกลิ่น Romance</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container">
+        <h2>น้ำหอมฉีดตัวและโรลออน</h2>
+        <p class="lead">น้ำหอมฉีดตัวเริ่มต้น 89 บาท โรลออน 149 บาท</p>
+        <a class="btn btn--gold" href="product.html">ดูสินค้าทั้งหมด</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="grid grid--3">
+        <div>
+          <h4>Body Scent</h4>
+          <p>น้ำหอมฉีดตัวและโรลออน 4 อารมณ์ ออกแบบมาเพื่อทุกจังหวะของวัน</p>
+        </div>
+        <div>
+          <h4>เมนู</h4>
+          <ul>
+            <li><a href="index.html">หน้าแรก</a></li>
+            <li><a href="product.html">สินค้าทั้งหมด</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>เลือกตามอารมณ์</h4>
+          <ul>
+            <li><a href="product.html?mood=fresh">Fresh</a></li>
+            <li><a href="product.html?mood=sweet">Sweet</a></li>
+            <li><a href="product.html?mood=confident">Confident</a></li>
+            <li><a href="product.html?mood=romance">Romance</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__bottom">&copy; 2026 Body Scent</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // เปิด/ปิดเมนูบนมือถือ
+    (function () {
+      var btn = document.querySelector(".nav-toggle");
+      var nav = document.getElementById("site-nav");
+      if (!btn || !nav) return;
+      btn.addEventListener("click", function () {
+        var open = nav.classList.toggle("is-open");
+        btn.setAttribute("aria-expanded", open);
+      });
+    })();
+  </script>
+</body>
+</html>
